@@ -1,0 +1,11 @@
+data/
+__pycache__/
+
+# Python development configurations
+.ipynb_checkpoints/
+.vscode/
+*.pyc
+
+# Optional: Ignore large model weight files if you save them later
+*.pt
+*.pth
